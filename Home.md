@@ -45,3 +45,10 @@ apt uptade
 apt install nginx
 systemctl enable nginx
 ```
+
+Viimeinen komento tekee web-palvelimesta automaattisesti käynnistyvän. `systemctl`-komenolla käynnistetään jaa sammutettaan palveluita:
+
+* `systemctl status nginx` näyttää palvelimen tilan ja sen käyttämät resurssit
+* `systemctl stop nginx` pysäyttää palvelimen
+* `systemctl start nginx` käynnistää palvelimen
+* `systemctl restart ngix` käynnistää uudelleen palvelimen. Käytetään päivitysten yhteydessä. 
