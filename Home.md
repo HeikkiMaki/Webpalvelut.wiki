@@ -37,3 +37,11 @@ getent group sudo
 ```
 
 Lisäyksen voit thedä debian 12 versioon useilla eri tavoilla ks. https://itslinuxguide.com/add-users-sudoers-file-debian/
+
+### NGINX-palvelun asennus
+Web-palvelu asennetaan seuraavia komentoja käyttämällä
+```shell
+apt uptade
+apt install nginx
+systemctl enable nginx
+```
