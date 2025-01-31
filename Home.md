@@ -12,3 +12,5 @@ Network: Default Switch
 Hard Disk: D:\Hyper-V\Test1\Test1\Virtual Hard Disks\Test1.vhdx (VHDX, dynamically expanding)
 Operating System: Will be installed from M:\lnx\Debian\debian-12.9.0-amd64-netinst.iso
 ```
+
+Koneelle määriteltiin kiinteä IP-osoite `172.23.209.186`.
