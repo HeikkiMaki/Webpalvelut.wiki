@@ -25,3 +25,14 @@ verkko (network) |  spatial.intra
 pääkäyttäjän salasana | Q2werty
 ensimmäinen käyttäjä | user
 enismmäisen käyttäjän salasana | Q2werty
+
+Koneen palveluihin lisättiin **SSH**-palvelin. Muutoin asennus tehtiin oletusasetuksin.
+
+Koneen asennuksen jälkeen lisättiin ensimmäinen käyttäjä sudoers-ryhmään: 
+
+```shell
+adduser user sudo
+getent group sudo
+```
+
+Lisäyksen voit thedä debian 12 versioon useilla eri tavoilla ks. https://itslinuxguide.com/add-users-sudoers-file-debian/
