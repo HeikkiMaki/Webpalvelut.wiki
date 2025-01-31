@@ -52,3 +52,11 @@ Viimeinen komento tekee web-palvelimesta automaattisesti käynnistyvän. `system
 * `systemctl stop nginx` pysäyttää palvelimen
 * `systemctl start nginx` käynnistää palvelimen
 * `systemctl restart ngix` käynnistää uudelleen palvelimen. Käytetään päivitysten yhteydessä. 
+
+### Webmin-hallinta
+sivujen päivittämistä ja tiedostojen siirtoa helpottamaan asennettiin **webmin**-sovellus:
+
+```shell
+apt install curl
+curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh
+```
