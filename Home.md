@@ -31,6 +31,7 @@ Koneen palveluihin lisättiin **SSH**-palvelin. Muutoin asennus tehtiin oletusas
 Koneen asennuksen jälkeen lisättiin ensimmäinen käyttäjä sudoers-ryhmään: 
 
 ```shell
+su -
 adduser user sudo
 getent group sudo
 ```
