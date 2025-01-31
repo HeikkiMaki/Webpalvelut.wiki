@@ -13,4 +13,15 @@ Hard Disk: D:\Hyper-V\Test1\Test1\Virtual Hard Disks\Test1.vhdx (VHDX, dynamical
 Operating System: Will be installed from M:\lnx\Debian\debian-12.9.0-amd64-netinst.iso
 ```
 
-Koneelle määriteltiin kiinteä IP-osoite `172.23.209.186`.
+Koneelle määriteltiin kiinteä IP-osoite `172.23.209.186`. Muut asetukset ilmenevät seuraavasti taulukosta:
+
+| Asetus | Arvo |
+|---|---|
+Reititin |
+DNS-palvelin 1 | 10.66.0.2
+DNS-palvelin 2 | 10.66.0.3
+konenimi | debian
+verkko (network) |  spatial.intra
+pääkäyttäjän salasana | Q2werty
+ensimmäinen käyttäjä | user
+enismmäisen käyttäjän salasana | Q2werty
