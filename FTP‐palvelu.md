@@ -30,6 +30,6 @@ Subsystem sftp internal-sftp
 # Add group contentcreators to settings
 Match Group contentcreators
 
-# Restrict commnds to stp only
+# Restrict commnds to sftp only
 ForceCommands internal-sftp
 ```
