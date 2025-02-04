@@ -66,3 +66,4 @@ systemctl enable webmin
 systemctl start webmin
 systemctl status webmin
 ```
+Webmin-palveluun päästään todellisen koneen selaimella osoitteessa `http://172.23.219.179:10000`. Palveluun voi kirjatua pääkäyttötunnuksella `root`. Työkalun avulla voidaan suorittaa palvelimen pääkäyttöön liittyvät tehtävät graafisesta käyttöliitymästä käsin. Web-sivujen päivitykseen voidaan käyttää ohjelman `Tools`-ryhmästä löytyvöö `File Manager`-työkalua. NGINX-palvelimen sivut sijaitsevat hakemistossa `var/www/html`. Alkuperäisen `inder.nginx-debian.html`-teidoston voi nimetä uudelleen esim `old.index-debian.html`, jolloin sitä ei enää käsitellä aloitussivuna. Tämän jälkeen kansioon tuodaan uusi aloitussivu `index.html` ja kansio `assets`, jossa on mm.sivuston kuvat 
