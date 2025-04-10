@@ -7,4 +7,7 @@ Tämän jälkeen annetaan pääkäyttötunnukselle salasanksi esim. `Q2werty` ja
 
 
 # Hallintatyökalujen asentaminen
-Windows-työasemaan asennetaan **PG Admin 4** -ohjelma osoitteesta [https://jdbc.postgresql.org/download/](https://jdbc.postgresql.org/download/). Jos koneessa on ennestään hallintaohjelma se kannattaa poistaa kokonaisuudessaan ennen uuden version asentamista. Tietokantojen suunitellua varten asennetaan **SQL Power Architect** -sovellus [Best of Bi](https://bestofbi.com/architect-download/). Koska itse palvelin os asenettu Debian-alustalle tarvitaan Windows-ajurit. **Java Database Connector (JDBC)** ajurit mahdollistava SQL Power Architect -sovellusken ja **DBeaver** -monitietokantasovellus käyttämiseen. Ajurit ladataan [Postgreen sivulta](https://jdbc.postgresql.org/download/)
+Windows-työasemaan asennetaan **PG Admin 4** -ohjelma osoitteesta [https://jdbc.postgresql.org/download/](https://jdbc.postgresql.org/download/). Jos koneessa on ennestään hallintaohjelma se kannattaa poistaa kokonaisuudessaan ennen uuden version asentamista. Tietokantojen suunitellua varten asennetaan **SQL Power Architect** -sovellus [Best of Bi](https://bestofbi.com/architect-download/). Koska itse palvelin os asenettu Debian-alustalle tarvitaan Windows-ajurit. **Java Database Connector (JDBC)** ajurit mahdollistava SQL Power Architect -sovellusken ja **DBeaver** -monitietokantasovellus käyttämiseen. Ajurit ladataan [Postgreen sivulta](https://jdbc.postgresql.org/download/). 
+
+## PG Admin
+PG Admin on ilmainen hallintatyökalu PostgreSQL-tietokantapalvelimen ylläpitoon. Sovelluksessa on runsaasi virheitä ja siitä syystä sitä kannataa päivittää aina, kun ohjelma ilmoittaa uudesta päivityksestä.
