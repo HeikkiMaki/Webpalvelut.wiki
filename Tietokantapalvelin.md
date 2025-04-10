@@ -25,3 +25,4 @@ yhteyden luomisen jälkeen on aina syytä testa yhteyden toiminta `Test Connecti
 
 ## DBeaver 
 Yhteys tietokantaa luodaan päävalikosta "töpseli" -painikeen avulla. Tietokanna tyypiksi valitaan PostgreSQL ja annetaan tietokanna yhteystiedot.
+Valitsemalla `Show all databases` -ruudun yhteys näyttää palvelimen kaikki tietokannat. Yhteyden toiminta varmistetaan `Test Connection` -painikella.
