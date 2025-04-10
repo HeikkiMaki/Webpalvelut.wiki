@@ -14,3 +14,4 @@ PG Admin on ilmainen hallintatyökalu PostgreSQL-tietokantapalvelimen ylläpitoo
 
 ![pgAdmin4_U8yZlNMAtK](https://github.com/user-attachments/assets/ae51f3c7-e3c0-4a0d-b664-b3b95529fa97)
 
+Hallintaohjelma piilotaa hakemistopuun oletuksena. Sitä tarvitaan kuitenkin kyselyissä tietokantaobjektien tuomisessa kyselyikkunaan. Sen saa näkyviin muuttamalla asetuksia `File - Preferences - Miscellaneous - User Interface - Layout - Classic`
