@@ -40,6 +40,7 @@ Tietokantoihin liityviä käyttöoikeuksia voidaan määritellä sekä komentopo
 
 ![dbeaver_MrhzX6TD2x](https://github.com/user-attachments/assets/d7b222bf-8af3-4381-8dcd-839bd1ec9b76)
 
+Kuvan yläosassa olevat oikeudet mahdollistavat pääkäyttöoikesien antamisen (Super User). Create Role oikeuden omava käyttäjä voi tehdä uusia käyttäjätunnuksia ja rymiä. Create Database -oikeuden omaava käyttäjä voi luoda itse omia tietokantoja palvelimelle. Tietoknna luoja on ns. `OWNER`, jola on tietokantaan täydet oikeudet. Replication-oikeuden omaava käyttäjä voi tehdä tietokannasta kopioita toiselle tietokantapalvelimelle. Yleensä ämä oikeus antaa muös oikeuden tehdä varmuskopiota tietokannasta.  
 
 Sekä käyttäjäll, että ryhmille voidaan märitellä käyttöoikeiksia eri tietokantaobjekteihin. Oikeudet ilmevät seuraavasta taulukosta:
 
