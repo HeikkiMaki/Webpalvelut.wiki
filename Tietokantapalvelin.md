@@ -59,3 +59,9 @@ Sekä käyttäjäll, että ryhmille voidaan märitellä käyttöoikeiksia eri ti
 :bulb: Termi `TRUNCATE`voi virheilmoituksissa myös tarkoittaa sitä, että syötetty tieto ei mahdu sille varattuun tilaan taulussa. Truncate --> katkaista.
 
 Käyttöoikeudet kannataa ensisijaisesti määritellä käyttjäryhmille (rooleille, joilla ei ole Cam Login -oikeudet) ja liittä sitten yksittäiset käyttäjät näihin ryhmiin. DBeaver ei kuitenkaan tarjoa mahdollisuutta käyttäjien ryhmään, lisääminen vaan se on tehtävä PGAdmin-sovelluksessa.
+
+
+Jos käyttäjä on luotu DBeaver-ohjelmassa, käyttäjätunnus avataan PGAdmi-sovelluksessa ja sitä päästään muokkaamaan valitsemalla ominaisuudet (properties) hiiren 2-painikkella. 
+
+![pgAdmin4_qoz0MqQqBF](https://github.com/user-attachments/assets/113f3ac8-016e-4a1c-829c-87d40fc3ca22)
+
