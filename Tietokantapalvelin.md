@@ -84,3 +84,16 @@ Oikeuslyhenteet:
 
 Joissakin yhteyksissä käytetään myös lyhennettä CRUD jossa C on Create (luonti), R Read (luku), U Upload (päivitys/muokkaus) D Delete (poisto).
 
+Luo seuraavat käyttäjät:
+| Käyttäjä | Ryhmät joihin kuuluu |
+|---|---|
+Jakke Jäynä | Tietotekniset palvelut
+Calle Keckelberg | Tietotekniset palvelut, Johto 
+Harri Herkkäusko | Johto
+Assi Kalma | Tauloushallinto Johto
+Tuitti Kiukkunen | Taloishallinto
+Liisa Lipevä | Osastosihteeri, Tietohallinto
+
+
+
+
