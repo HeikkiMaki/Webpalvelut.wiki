@@ -61,7 +61,26 @@ Sekä käyttäjäll, että ryhmille voidaan märitellä käyttöoikeiksia eri ti
 Käyttöoikeudet kannataa ensisijaisesti määritellä käyttjäryhmille (rooleille, joilla ei ole Cam Login -oikeudet) ja liittä sitten yksittäiset käyttäjät näihin ryhmiin. DBeaver ei kuitenkaan tarjoa mahdollisuutta käyttäjien ryhmään, lisääminen vaan se on tehtävä PGAdmin-sovelluksessa.
 
 
-Jos käyttäjä on luotu DBeaver-ohjelmassa, käyttäjätunnus avataan PGAdmi-sovelluksessa ja sitä päästään muokkaamaan valitsemalla ominaisuudet (properties) hiiren 2-painikkella. 
+Jos käyttäjä on luotu DBeaver-ohjelmassa, käyttäjätunnus avataan PGAdmi-sovelluksessa ja sitä päästään muokkaamaan valitsemalla ominaisuudet (properties) hiiren 2-painikkella. Ryhmäjäsenyydet ovat muokattavissa **Membership**-välilehdessä 
 
-![pgAdmin4_qoz0MqQqBF](https://github.com/user-attachments/assets/113f3ac8-016e-4a1c-829c-87d40fc3ca22)
+
+![pgAdmin4_V8Y770H6VS](https://github.com/user-attachments/assets/8cc46150-7394-44a2-9e9e-29a7a0d69e35)
+
+## Harjoitus
+Laiterekisteriä käyttävät sekä organisaation tietotekniset palveut, johto ka taloushallinto. Luo ryhmä näitä osastoja varten. Tarvittavat käyttöoikeudet ilmenevät seuraavasta taulukosta:
+
+| Rooli | Kohde | Oikeudet |
+|---|---|---|
+Tietotekniset palvelut | Kaikki taulut | RVM
+Johto | Kaikki taulut | R
+Taloushallinto | Laite-taulu Laitetyyppu-taulu | R
+Liisa Lipevä | Kaikki taulut | RD
+
+Oikeuslyhenteet:
+* R (Read) lukuoikeus
+* W (Write) tallennusoikeus
+* M (Modify) muokkausoikeus
+* D (Delete) poisto-oikeus
+
+Joissakin yhteyksissä käytetään myös lyhennettä CRUD jossa C on Create (luonti), R Read (luku), U Upload (päivitys/muokkaus) D Delete (poisto).
 
