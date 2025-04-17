@@ -33,3 +33,25 @@ Open Database Connector (ODBC) | https://www.postgresql.org/ftp/odbc/releases/
 ## DBeaver 
 Yhteys tietokantaa luodaan päävalikosta "töpseli" -painikeen avulla. Tietokanna tyypiksi valitaan PostgreSQL ja annetaan tietokanna yhteystiedot.
 Valitsemalla `Show all databases` -ruudun yhteys näyttää palvelimen kaikki tietokannat. Yhteyden toiminta varmistetaan `Test Connection` -painikella.
+
+
+## Käyttöoikeude
+Tietokantoihin liityviä käyttöoikeuksia voidaan määritellä sekä komentopohjaisesti, että PG Admin ja DBeaver -sovelluksien graafisesta käyttöliitymästä. PostgreSQl:n käyttäjähallinta on erittäin pelkistetty. Käyttäjästä ja käyttäjäryhmistä käytetään termiä **rooli* (role). Jos roolin avulla voi kirjautua, kysessä on käytäjätunnus (user, login). Jos roolilla ei ole kirjautumisominaisuutta se on ryhmä.
+
+![dbeaver_XzbDwrf6mu](https://github.com/user-attachments/assets/21a393e3-5a3a-40a2-b016-d6d73b325256)
+
+Sekä käyttäjäll, että ryhmille voidaan märitellä käyttöoikeiksia eri tietokantaobjekteihin. Oikeudet ilmevät seuraavasta taulukosta:
+
+| Nimitys | Oikeus |
+|---|---|
+`SELECT` | Lukea tiedot
+`INSER` | Lisätä tietoa
+`UPDATE` | Muokata tietoja
+`DELETE` | Poistaa tietoja
+`TRUNCATE` | 
+`CREATE` |
+`GRANT` | 
+
+
+
+
