@@ -58,3 +58,4 @@ Sekä käyttäjäll, että ryhmille voidaan märitellä käyttöoikeiksia eri ti
 
 :bulb: Termi `TRUNCATE`voi virheilmoituksissa myös tarkoittaa sitä, että syötetty tieto ei mahdu sille varattuun tilaan taulussa. Truncate --> katkaista.
 
+Käyttöoikeudet kannataa ensisijaisesti määritellä käyttjäryhmille (rooleille, joilla ei ole Cam Login -oikeudet) ja liittä sitten yksittäiset käyttäjät näihin ryhmiin.
