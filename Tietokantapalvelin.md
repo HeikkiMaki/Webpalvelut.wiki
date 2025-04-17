@@ -27,7 +27,7 @@ yhteyden luomisen jälkeen on aina syytä testa yhteyden toiminta `Test Connecti
 |---|---|
 Java Database Connector (JDBC) | https://jdbc.postgresql.org/
 .net (npgsql) | https://github.com/npgsql/npgsql/releases
-Open Database Connector (odbs) | https://www.postgresql.org/ftp/odbc/releases/           
+Open Database Connector (ODBC) | https://www.postgresql.org/ftp/odbc/releases/           
 
 
 ## DBeaver 
